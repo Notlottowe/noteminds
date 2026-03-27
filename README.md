@@ -1,36 +1,61 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Noteminds 🧠
 
-## Getting Started
+Noteminds is an AI-powered personal developer notebook built with Next.js. It allows users to write down study notes and instantly clean, enhance, and format them using an integrated AI model, ensuring notes are organized and easy to read.
 
-First, run the development server:
+## ✨ Features
 
-```bash
+*   **AI Note Enhancement:** Powered by GPT-4o (via GitHub Models), the "Enhance" button cleans up grammar, improves flow, and formats raw notes without altering the core meaning.
+*   **Minimalist UI:** A clean, distraction-free text editor tailored for developers and students.
+*   **Dynamic Bottom Sheet:** A smooth, animated "More" menu for extended actions.
+*   **Real-Time Clock:** Displays the user's current local time upon login.
+
+## 🛠 Tech Stack
+
+*   **Framework:** [Next.js](https://nextjs.org/) (App Router)
+*   **Language:** TypeScript
+*   **Styling:** Tailwind CSS
+*   **AI Integration:** OpenAI SDK (configured for Azure/GitHub Models)
+*   **Fonts:** Geist, Geist Mono, Rubik
+
+## 🚀 Getting Started
+
+### Prerequisites
+You will need Node.js installed and a GitHub Models API token to run the AI enhancement feature.
+
+### 1. Clone and Install
+Clone the repository and install the dependencies:
+
+\`\`\`bash
+npm install
+# or
+yarn install
+# or
+pnpm install
+\`\`\`
+
+### 2. Environment Variables
+Create a \`.env.local\` file in the root of your project and add your GitHub Models token:
+
+\`\`\`env
+GITHUB_MODELS_TOKEN=your_token_here
+\`\`\`
+
+### 3. Run the Development Server
+Start the development server:
+
+\`\`\`bash
 npm run dev
 # or
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+\`\`\`
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000) with your browser to see the result. You can start editing the page by modifying \`app/page.tsx\`.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📂 Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+*   \`app/page.tsx\`: The main user interface, containing the text editor and bottom sheet logic.
+*   \`app/actions.ts\`: Server actions handling the OpenAI API calls for note enhancement.
+*   \`app/layout.tsx\`: The root layout defining the HTML structure and global fonts.
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🤝 Contributing
+Feedback and contributions are welcome! Feel free to open an issue or submit a pull request.
